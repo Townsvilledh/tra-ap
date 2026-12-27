@@ -77,6 +77,12 @@ table.check td,table.check th{border-bottom:1px solid var(--line);padding:6px 4p
 #toast.show{opacity:1}
 .kbd{background:#000;border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-size:.75rem}
 @media (orientation:portrait){.tag{display:none}#projName{width:105px}}
+
+.lillechip{display:flex;align-items:center;gap:7px;border:1px solid rgba(247,147,26,.45);border-radius:99px;padding:3px 11px 3px 3px;background:linear-gradient(180deg,#1b1409,#100c06);font-weight:700;font-size:.8rem;white-space:nowrap}
+.lillechip img{width:26px;height:26px;border-radius:50%;object-fit:cover}
+.lillehead{display:flex;gap:12px;align-items:center}
+.lillehead img{width:54px;height:54px;border-radius:16px;object-fit:cover;border:1px solid rgba(247,147,26,.5)}
+.lillehead h3{margin:0}.lillehead p{margin:2px 0 0}
 </style></head><body>
 <header class="top">
  <div class="toprow">
@@ -84,6 +90,7 @@ table.check td,table.check th{border-bottom:1px solid var(--line);padding:6px 4p
   <input id="projName" value="My First Tra-ap" aria-label="Project name">
   <button id="undoBtn" class="small">↩ Undo</button>
   <button id="fullBtn" class="small">⛶ Full</button>
+  <span class="lillechip"><img src="data:image/webp;base64,UklGRlIEAABXRUJQVlA4IEYEAADwEwCdASpBAGAAPm0uk0akIqGhKrmbmIANiWcA1XSNuj2A3oHPjaZXArOnEvKp3fVlZ8FtJfNI8hn1l7BHSi9CU/sLj07UDAnaCtWZOJH4UiMSWSThLrkzf/Rh+o2OZD4w2p42VINVlv29wru8gTZAzuXN8gX59D6YLobeBhclxFTooqDmDkDqsXx3Y92zr00DQBSZAfXdhUPsIIMFvLlAef8R2BmCgIAA/v02mfyr7QzzfhjI6D057fECQAvcJSSvmAiv42ZrrLM1+YaodwAsyX2MsoFfH4pOLuNx4x9znnWVSqPRkCYFUSZ7lTjBhQ0At44FcPTRzlFP0rKTgAl3R+7DXm8YE7FLxhIc8ONHwAPFpIhTINxDA0r+3PYJDi/EzznX52WsJlPKkdDQKQvP9t7KX+Esut42y9CswoiS2Tf/NBCmmkqCrz6rUZP85AhZniyGWb12mkl6nc6h9iIFU2iw1aBa/KvkqW4AeWsst8AmVeDNZGrj4oDwvav9JV9hECzY8Fbir8VwS5gQ2zjFCe1zcwsmwgmOhSuji6JEPiADEKcSVk5mzAkPvn3ibbGH3GbAEGTS6rvzOe0LWdNn8vo8WkIaQP/5u/97n1bdPzs2SXY0nwI3/ndvtesc9K0QDRgBQ5joEQzmJAdzrUmozaUDjNNpGvsm+pFXAXKwZU91BLH8cbbErRgw1GHIvVR+09hZP4/G7QwcrICDIVH9EmzAItOunPsCbL3THhg6hUbHdLA2fvD1hbQWCn9m8uR0BBLsQvEUFynbfItXYqiDq9ZQxx59zrQ8zookNYN1bUY5IOgWsvI5IIwrw2veZLIw+TB13qi2eDypcSnFYSoAzUn/y8wCvgN6XjIfhPwobi0iCcz8970gsaTfw3HxgqNvpMSUATPRmOJj7/k03XHR4ZU3bYGQ9CSQxcP2UI+8hE+8JQDAoEQRQNJw54yKPTgQYyn3aOqMqZ/R2kACL1jp0AQwjTmFdeeQwYORpYB4kPXq3A95pFIEeFsyyUHBTGiTUgz4lfaZP5FnuxPqLIupbREwl7IAu0a3jJJpG/wHC5Ms5seohJxT5u4qg3dbGeXG3F9jphRaK4Mw+rw+d32xJtldt8s7d4Al8GzgrfElQB8NI9sG/wo8Ef54va32lYuRYKTcrZKQv0qOxhW86QRKRDsi2W68Mna5TTuScsjPwXFfrTXio07HPPP3ovQECoEtrToq9UL3PFWrRbjCvn0qddnPk6ZD4YcjmOc0HmWGDRgTB2x3HbSD9NIvRlVRDtrwYs0R8BVANvV1HVfwQW8omZr0zgHH2EhoousCkzAHEwTAe9CgIxsE3rU6ou8Xo/2nfPlRZ0LNkRIME/9i1Szj12ySzyOLTlY2/0294TtUh1TF95/hAAT1P9Od28WLPa1DjqsiheZf/VabrlYOEPtM1lgobpRdQeWi5EzClM6gSKzNxeGAAA==" alt="Lille">Lille · AI producer</span>
   <button id="checkBtnTop" class="small purple">✓ Sound check</button>
  </div>
  <div class="transport">
@@ -152,6 +159,22 @@ table.check td,table.check th{border-bottom:1px solid var(--line);padding:6px 4p
 </section>
 <!-- CREATE -->
 <section id="view-create" class="view">
+ <div class="card" id="lilleCard">
+  <div class="lillehead"><img src="data:image/webp;base64,UklGRlIEAABXRUJQVlA4IEYEAADwEwCdASpBAGAAPm0uk0akIqGhKrmbmIANiWcA1XSNuj2A3oHPjaZXArOnEvKp3fVlZ8FtJfNI8hn1l7BHSi9CU/sLj07UDAnaCtWZOJH4UiMSWSThLrkzf/Rh+o2OZD4w2p42VINVlv29wru8gTZAzuXN8gX59D6YLobeBhclxFTooqDmDkDqsXx3Y92zr00DQBSZAfXdhUPsIIMFvLlAef8R2BmCgIAA/v02mfyr7QzzfhjI6D057fECQAvcJSSvmAiv42ZrrLM1+YaodwAsyX2MsoFfH4pOLuNx4x9znnWVSqPRkCYFUSZ7lTjBhQ0At44FcPTRzlFP0rKTgAl3R+7DXm8YE7FLxhIc8ONHwAPFpIhTINxDA0r+3PYJDi/EzznX52WsJlPKkdDQKQvP9t7KX+Esut42y9CswoiS2Tf/NBCmmkqCrz6rUZP85AhZniyGWb12mkl6nc6h9iIFU2iw1aBa/KvkqW4AeWsst8AmVeDNZGrj4oDwvav9JV9hECzY8Fbir8VwS5gQ2zjFCe1zcwsmwgmOhSuji6JEPiADEKcSVk5mzAkPvn3ibbGH3GbAEGTS6rvzOe0LWdNn8vo8WkIaQP/5u/97n1bdPzs2SXY0nwI3/ndvtesc9K0QDRgBQ5joEQzmJAdzrUmozaUDjNNpGvsm+pFXAXKwZU91BLH8cbbErRgw1GHIvVR+09hZP4/G7QwcrICDIVH9EmzAItOunPsCbL3THhg6hUbHdLA2fvD1hbQWCn9m8uR0BBLsQvEUFynbfItXYqiDq9ZQxx59zrQ8zookNYN1bUY5IOgWsvI5IIwrw2veZLIw+TB13qi2eDypcSnFYSoAzUn/y8wCvgN6XjIfhPwobi0iCcz8970gsaTfw3HxgqNvpMSUATPRmOJj7/k03XHR4ZU3bYGQ9CSQxcP2UI+8hE+8JQDAoEQRQNJw54yKPTgQYyn3aOqMqZ/R2kACL1jp0AQwjTmFdeeQwYORpYB4kPXq3A95pFIEeFsyyUHBTGiTUgz4lfaZP5FnuxPqLIupbREwl7IAu0a3jJJpG/wHC5Ms5seohJxT5u4qg3dbGeXG3F9jphRaK4Mw+rw+d32xJtldt8s7d4Al8GzgrfElQB8NI9sG/wo8Ef54va32lYuRYKTcrZKQv0qOxhW86QRKRDsi2W68Mna5TTuScsjPwXFfrTXio07HPPP3ovQECoEtrToq9UL3PFWrRbjCvn0qddnPk6ZD4YcjmOc0HmWGDRgTB2x3HbSD9NIvRlVRDtrwYs0R8BVANvV1HVfwQW8omZr0zgHH2EhoousCkzAHEwTAe9CgIxsE3rU6ou8Xo/2nfPlRZ0LNkRIME/9i1Szj12ySzyOLTlY2/0294TtUh1TF95/hAAT1P9Od28WLPa1DjqsiheZf/VabrlYOEPtM1lgobpRdQeWi5EzClM6gSKzNxeGAAA==" alt="Lille">
+   <div><h3>Lille — your AI in Tra-ap</h3>
+   <p id="lilleModeLine">Meet your AI producer: Lille composes, arranges, engineers, mixes and masters — you grade keep or discard.</p></div></div>
+  <div class="row" style="margin-top:10px">
+   <div class="seg"><button id="lilleModeProducer" class="on">Meet your AI producer</button><button id="lilleModeAssistant">You are the producer</button></div>
+  </div>
+  <div class="row" style="margin-top:8px">
+   <input id="lilleBrief" placeholder="Brief Lille: reggae rap hook in Am at 98, deep log, soft keys" style="flex:1;min-width:230px">
+   <button id="lilleProduceBtn">Lille, produce it</button>
+  </div>
+  <div class="row" style="margin-top:8px">
+   <button id="lilleKeepBtn">Keep</button><button id="lilleDiscardBtn" class="ghost">Discard</button>
+   <span id="lilleGradeLine" class="scenelabel">Nothing kept or published without your keep.</span>
+  </div>
+ </div>
  <div class="card"><h3>🔤 Sound design by words</h3>
   <div class="row"><input id="wordInput" placeholder="try: punchy kick · dark log drum · soft marimba · bright pluck" style="flex:1;min-width:230px">
   <button id="wordApply">Shape selected channel</button></div>
@@ -593,4 +616,46 @@ function renderAll(){$("#projName").value=proj.name||"My First Tra-ap";$("#bpm")
  renderChips();renderPlaylist();renderRack();renderPRChannels();renderMixer();renderCreate();drawPR(-1);updateSongLabel();}
 renderAll();
 if(location.hash==="#soundcheck")setTimeout(runSoundCheck,600);
+
+/* Lille producer presence (1.0.81): two modes locked.
+   Meet your AI producer = Lille produces, user grades
+   keep-or-discard. You are the producer = Lille is the
+   assistant engineer, user decides. */
+(function(){
+ var mode=localStorage.getItem("lilleMode")||"meet-your-ai-producer";
+ var line=document.querySelector("#lilleModeLine");
+ var bp=document.querySelector("#lilleModeProducer");
+ var ba=document.querySelector("#lilleModeAssistant");
+ function render(){
+  bp.classList.toggle("on",mode==="meet-your-ai-producer");
+  ba.classList.toggle("on",mode!=="meet-your-ai-producer");
+  line.textContent=mode==="meet-your-ai-producer"
+   ?"Meet your AI producer: Lille composes, arranges, engineers, mixes and masters — you grade keep or discard."
+   :"You are the producer: Lille is your assistant engineer — she prepares, measures and suggests, you decide.";
+  localStorage.setItem("lilleMode",mode);
+ }
+ bp.onclick=function(){mode="meet-your-ai-producer";render();};
+ ba.onclick=function(){mode="you-are-the-producer";render();};
+ document.querySelector("#lilleProduceBtn").onclick=function(){
+  var brief=document.querySelector("#lilleBrief").value||"chill piano in Am at 100";
+  document.querySelector("#sentenceInput").value=brief;
+  document.querySelector("#sentenceBtn").click();
+  document.querySelector("#lilleGradeLine").textContent=
+   mode==="meet-your-ai-producer"
+   ?"Lille produced a scene from your brief — grade it: keep or discard."
+   :"Assistant engineer prepared a scene from your brief — your call: keep or discard.";
+ };
+ function grade(decision){
+  var log=[];try{log=JSON.parse(localStorage.getItem("lilleGrades")||"[]");}catch(e){}
+  log.push({decision:decision,mode:mode,at:new Date().toISOString()});
+  localStorage.setItem("lilleGrades",JSON.stringify(log));
+  document.querySelector("#lilleGradeLine").textContent=
+   decision==="keep"?"Kept. Lille records the keep; nothing publishes without you."
+   :"Discarded. Recorded, never argued — brief Lille again or take the chair.";
+  if(typeof toast==="function")toast(decision==="keep"?"Kept":"Discarded");
+ }
+ document.querySelector("#lilleKeepBtn").onclick=function(){grade("keep");};
+ document.querySelector("#lilleDiscardBtn").onclick=function(){grade("discard");};
+ render();
+})();
 </script></body></html>
